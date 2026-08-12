@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 800px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+.game {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Área das peças */
+.pecas {
+    width: 250px;
+    min-height: 250px;
+    border: 3px dashed #aaa;
+    border-radius: 15px;
+    padding: 15px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+
+    background: #f5f5f5;
+}
+
+/* Peças */
+.peca {
+    width: 100px;
+    height: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 50px;
+    background: white;
+
+    border: 3px solid #555;
+    border-radius: 10px;
+
+    cursor: grab;
+    user-select: none;
+
+    transition: transform 0.2s;
+}
+
+.peca:hover {
+    transform: scale(1.05);
+}
+
+.peca:active {
+    cursor: grabbing;
+}
+
+/* Tabuleiro */
+.tabuleiro {
+    width: 250px;
+    height: 250px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    border: 4px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Espaços onde as peças serão colocadas */
+.espaco {
+    width: 125px;
+    height: 125px;
+
+    border: 2px dashed #888;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #eeeeee;
+}
+
+.espaco.destacado {
+    background: #d5f5d5;
+    border-color: green;
+}
+
+/* Quando a peça está correta */
+.espaco.correto {
+    background: #b8f5b8;
+    border: 2px solid green;
+}
+
+#mensagem {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#reiniciar {
+    margin-top: 10px;
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #4CAF50;
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#reiniciar:hover {
+    background: #388E3C;
+}
